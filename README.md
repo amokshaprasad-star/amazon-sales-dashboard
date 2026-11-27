@@ -1,6 +1,6 @@
 # Amazon Sales Dashboard
 
-![Dashboard preview](images/dashboard.png)
+![Dashboard preview](dashboard.png.png)
 
 ## Overview
 A dashboard breaking down sales and profit by category, segment and ship mode.
@@ -8,7 +8,7 @@ A dashboard breaking down sales and profit by category, segment and ship mode.
 **Tools:** [Confirm tool, e.g. Power BI]
 
 ## Dataset
-About 25.04K orders and 10.29K products. [Add source and columns]
+About 25.04K orders and 10.29K products. 
 
 ## What I did
 - [Add steps from your report]
