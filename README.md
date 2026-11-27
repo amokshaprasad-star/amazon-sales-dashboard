@@ -1,6 +1,6 @@
 # Amazon Sales Dashboard
 
-![Dashboard preview](dashboard.png.png)
+![Dashboard preview](<dashboard.png (3).png>)
 
 ## Overview
 A dashboard breaking down sales and profit by category, segment and ship mode.
